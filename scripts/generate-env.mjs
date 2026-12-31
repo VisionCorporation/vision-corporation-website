@@ -6,8 +6,6 @@ if (existsSync('.env')) {
     process.loadEnvFile('.env');
 }
 
-dotenv.config();
-
 const {
     CONTENTFUL_SPACE_ID,
     CONTENTFUL_ACCESS_TOKEN,
