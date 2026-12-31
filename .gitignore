@@ -38,6 +38,15 @@ testem.log
 /typings
 __screenshots__/
 
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Generated Angular environment files
+/src/environments/environment.ts
+/src/environments/environment.prod.ts
+
 # System files
 .DS_Store
 Thumbs.db
