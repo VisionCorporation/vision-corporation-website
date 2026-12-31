@@ -1,6 +1,10 @@
 
-import dotenv from 'dotenv';
+import { existsSync } from 'node:fs';
 import { mkdir, writeFile } from 'node:fs/promises';
+
+if (existsSync('.env')) {
+    process.loadEnvFile('.env');
+}
 
 dotenv.config();
 
