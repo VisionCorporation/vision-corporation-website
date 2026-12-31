@@ -1,0 +1,459 @@
+<main class="overflow-x-clip bg-(--color-light) text-(--color-dark)">
+    <section class="relative isolate">
+        <div aria-hidden="true"
+            class="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_1px_1px,rgba(0,0,0,0.09)_1px,transparent_0)] bg-size-[26px_26px] mask-[linear-gradient(to_bottom,black_30%,transparent)]">
+        </div>
+
+        <div aria-hidden="true"
+            class="pointer-events-none absolute -left-40 top-10 -z-10 h-[420px] w-[420px] rounded-full bg-(--color-primary)/10 blur-3xl">
+        </div>
+
+        <div aria-hidden="true"
+            class="pointer-events-none absolute -right-32 -top-20 -z-10 h-[460px] w-[460px] rounded-full bg-(--color-primary)/15 blur-3xl">
+        </div>
+
+        <div
+            class="mx-auto grid max-w-[1400px] items-center gap-16 px-4 py-16 md:px-8 lg:grid-cols-2 lg:gap-12 lg:px-14 lg:py-24">
+
+            <div>
+                <p class="mb-3 text-sm font-medium uppercase tracking-wider text-(--color-primary)">
+                    Blog
+                </p>
+
+                <h1 class="mt-6 text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl xl:text-6xl">
+                    Ideas to help your business
+                    <span class="relative inline-block text-(--color-primary)">
+                        build, grow, and lead.
+                        <svg aria-hidden="true" class="absolute -bottom-2 left-0 h-2 w-full" viewBox="0 0 200 8"
+                            fill="none" preserveAspectRatio="none">
+                            <path d="M2 6c40-5 100-5 196 0" stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round" />
+                        </svg>
+                    </span>
+                </h1>
+
+                <p class="mt-8 max-w-xl text-lg leading-relaxed text-(--color-dark)/70">
+                    Practical advice on websites, search, digital marketing and building technology in Africa,
+                    written in plain language.
+                </p>
+            </div>
+
+            <div class="relative mx-auto w-full max-w-[520px] py-8 lg:ml-auto lg:mr-0" aria-hidden="true">
+
+                <div class="rounded-3xl border border-black/10 bg-white p-5 shadow-2xl shadow-black/10 sm:p-6">
+                    <div
+                        class="relative flex aspect-video items-center justify-center overflow-hidden rounded-2xl bg-(--color-primary)/10">
+
+                        <div
+                            class="absolute inset-0 bg-[radial-gradient(circle_at_1px_1px,rgba(0,0,0,0.1)_1px,transparent_0)] bg-size-[20px_20px]">
+                        </div>
+
+                        <svg class="relative h-12 w-12 text-(--color-primary)" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z" />
+                            <path d="M14 3v6h6" />
+                            <path d="M8 13h8M8 17h5" />
+                        </svg>
+                    </div>
+
+                    <div class="mt-5 flex items-center gap-2">
+                        <span
+                            class="rounded-full bg-(--color-primary)/10 px-3 py-1 text-xs font-medium text-(--color-primary)">
+                            Insights
+                        </span>
+                        <span class="text-xs text-(--color-dark)/50">
+                            Ideas that move businesses forward
+                        </span>
+                    </div>
+
+                    <div class="mt-4 h-3.5 w-4/5 rounded-full bg-black/15"></div>
+                    <div class="mt-3 h-2 w-full rounded-full bg-black/10"></div>
+                    <div class="mt-2 h-2 w-3/5 rounded-full bg-black/10"></div>
+                </div>
+
+                <div
+                    class="absolute -left-2 bottom-2 hidden rounded-2xl border border-black/10 bg-white p-4 shadow-xl shadow-black/10 sm:block lg:-left-6">
+                    <div class="flex items-center gap-3">
+                        <span
+                            class="flex h-9 w-9 items-center justify-center rounded-xl bg-(--color-primary)/10 text-(--color-primary)">
+                            <svg class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 20h9" />
+                                <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+                            </svg>
+                        </span>
+
+                        <div>
+                            <p class="text-sm font-semibold">Plain language</p>
+                            <p class="text-xs text-(--color-dark)/60">
+                                Real questions, honest answers
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    @if (isLoading()) {
+    <section class="py-12 sm:py-14 lg:py-16">
+        <div class="mx-auto max-w-[1400px] px-4 md:px-8 lg:px-14">
+
+            <div
+                class="grid grid-cols-1 items-stretch overflow-hidden rounded-3xl border border-black/10 bg-white shadow-sm lg:grid-cols-12">
+
+                <div class="skeleton min-h-56 sm:min-h-72 lg:col-span-7 lg:min-h-95"></div>
+
+                <div class="flex flex-col justify-center gap-5 p-5 sm:p-7 lg:col-span-5 lg:p-8 xl:p-10">
+                    <div class="skeleton h-5 w-24 rounded-full"></div>
+
+                    <div class="space-y-3">
+                        <div class="skeleton h-7 w-full rounded"></div>
+                        <div class="skeleton h-7 w-4/5 rounded"></div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <div class="skeleton h-4 w-full rounded"></div>
+                        <div class="skeleton h-4 w-full rounded"></div>
+                        <div class="skeleton h-4 w-3/4 rounded"></div>
+                    </div>
+
+                    <div class="skeleton mt-2 h-11 w-36 rounded-full"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    }
+
+    @else if (featuredPost(); as post) {
+    <section class="py-12 sm:py-14 lg:py-16">
+        <div class="mx-auto max-w-[1400px] px-4 md:px-8 lg:px-14">
+
+            <article
+                class="group relative mb-4 grid items-stretch overflow-hidden rounded-3xl border border-black/10 bg-white shadow-sm transition-all duration-300 ease-out hover:border-(--color-primary)/40 hover:shadow-xl motion-reduce:transition-none lg:mb-8 lg:grid-cols-12">
+
+                <div
+                    class="relative min-h-56 overflow-hidden bg-(--color-primary)/10 sm:min-h-72 lg:col-span-7 lg:min-h-95">
+
+                    @if (getImageUrl(post.fields.featuredImage); as imageUrl) {
+                    <img [src]="imageUrl" [alt]="getImageTitle(post.fields.featuredImage) || post.fields.title"
+                        width="1200" height="800" loading="eager" fetchpriority="high"
+                        class="absolute inset-0 h-full w-full object-cover" />
+                    } @else {
+                    <div aria-hidden="true"
+                        class="absolute inset-0 bg-[radial-gradient(circle_at_1px_1px,rgba(0,0,0,0.1)_1px,transparent_0)] bg-size-[22px_22px]">
+                    </div>
+
+                    <div aria-hidden="true"
+                        class="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-(--color-primary)/20 blur-3xl">
+                    </div>
+
+                    <div class="absolute inset-0 flex items-center justify-center text-(--color-primary)">
+                        <svg class="h-14 w-14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z" />
+                            <path d="M14 3v6h6" />
+                            <path d="M8 13h8M8 17h5" />
+                        </svg>
+                    </div>
+                    }
+
+                    <span
+                        class="absolute left-3 top-3 z-10 rounded-full bg-(--color-primary) px-3 py-1.5 text-xs font-medium text-white">
+                        Featured
+                    </span>
+                </div>
+
+                <div class="flex flex-col items-start justify-center gap-4 p-5 sm:p-7 lg:col-span-5 lg:p-8 xl:p-10">
+
+                    <div class="flex flex-wrap items-center gap-3 text-sm">
+                        @if (getCategoryName(post.fields.category); as category) {
+                        <span
+                            class="rounded-full bg-(--color-primary)/10 px-3 py-1 text-xs font-medium uppercase text-(--color-primary)">
+                            {{ category }}
+                        </span>
+                        }
+
+                        @if (post.fields.publishedDate) {
+                        <span class="text-(--color-dark)/50">
+                            {{ post.fields.publishedDate | date:'MMM d, y' }}
+                            · {{ getReadTime(post.fields.content) }} min read
+                        </span>
+                        }
+                    </div>
+
+                    <h2 class="text-2xl font-semibold leading-tight sm:text-3xl">
+                        {{ post.fields.title }}
+                    </h2>
+
+                    @if (post.fields.excerpt) {
+                    <p class="text-pretty leading-relaxed text-(--color-dark)/70">
+                        {{ post.fields.excerpt }}
+                    </p>
+                    }
+
+                    <a [routerLink]="['/blog', post.fields.slug]"
+                        class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-(--color-primary) px-6 py-3 text-sm font-medium text-white transition-colors hover:opacity-90 focus:outline-none focus-visible:ring-2 focus-visible:ring-(--color-primary) focus-visible:ring-offset-2 sm:w-auto">
+
+                        Read more
+
+                        <span class="sr-only">
+                            about {{ post.fields.title }}
+                        </span>
+
+                        <svg class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </section>
+    }
+
+
+    <section id="articles" class="py-12 sm:py-14 lg:py-16">
+        <div class="mx-auto flex max-w-[1400px] flex-col gap-8 px-4 sm:gap-10 md:px-8 lg:px-14">
+
+            @if (!isLoading() && !hasError() && blogPosts().length > 0) {
+            <div class="flex flex-col gap-4 border-b border-black/10 pb-5 lg:flex-row lg:items-center lg:gap-6">
+
+                <div class="min-w-0 flex-1">
+                    <div #tabContainer id="blog-tabs" role="tablist" aria-label="Blog categories"
+                        class="category-scroll flex gap-2 overflow-x-auto p-1">
+
+                        @for (category of categories(); track category) {
+                        <button #tabButton type="button" role="tab" [attr.id]="category === ALL ? 'blog-tab-all' : null"
+                            [attr.aria-selected]="activeCategory() === category"
+                            (click)="setActiveCategory(category, tabButton, tabContainer)"
+                            [class]="activeCategory() === category
+                                ? 'border-(--color-primary) bg-(--color-primary) text-white'
+                                : 'border-black/15 text-[#5b6b7a] hover:border-(--color-primary) hover:text-(--color-primary)'"
+                            class="shrink-0 cursor-pointer rounded-full border px-4 py-2 text-[12px] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-(--color-primary) sm:text-[14px]">
+
+                            {{ category }}
+                        </button>
+                        }
+                    </div>
+                </div>
+
+                <div class="relative w-full lg:w-72 lg:shrink-0">
+                    <svg class="pointer-events-none absolute left-3.5 top-1/2 h-5 w-5 -translate-y-1/2 text-(--color-dark)/50"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+
+                    <input type="search" placeholder="Search articles..." aria-label="Search articles"
+                        [value]="searchTerm()" (input)="onSearch($event)"
+                        class="w-full rounded-full border border-black/15 bg-white py-2.5 pl-10 pr-4 placeholder:text-[#5b6b7a] focus:border-(--color-primary) focus:outline-none focus:ring-2 focus:ring-(--color-primary)/30" />
+                </div>
+            </div>
+            }
+
+
+            @if (isLoading()) {
+            <div class="grid grid-cols-1 items-stretch gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
+
+                @for (item of [1, 2, 3, 4, 5, 6]; track item) {
+                <article class="overflow-hidden rounded-3xl border border-black/10 bg-white">
+
+                    <div class="skeleton aspect-16/10"></div>
+
+                    <div class="flex flex-col gap-4 p-5 sm:p-6">
+                        <div class="skeleton h-4 w-24 rounded-full"></div>
+
+                        <div class="space-y-2">
+                            <div class="skeleton h-5 w-full rounded"></div>
+                            <div class="skeleton h-5 w-4/5 rounded"></div>
+                        </div>
+
+                        <div class="space-y-2">
+                            <div class="skeleton h-3.5 w-full rounded"></div>
+                            <div class="skeleton h-3.5 w-full rounded"></div>
+                            <div class="skeleton h-3.5 w-2/3 rounded"></div>
+                        </div>
+
+                        <div class="skeleton mt-2 h-4 w-28 rounded"></div>
+                    </div>
+                </article>
+                }
+            </div>
+            }
+
+
+            @else if (hasError()) {
+            <div
+                class="flex flex-col items-center justify-center rounded-xl border border-black/10 bg-black/2 px-5 py-16 text-center">
+
+                <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-full bg-(--color-primary)/10">
+                    <svg class="h-7 w-7 text-(--color-primary)" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 9v4" />
+                        <path d="M12 17h.01" />
+                        <path d="M10.3 3.9 2.4 17.5a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z" />
+                    </svg>
+                </div>
+
+                <h3 class="text-xl font-semibold">
+                    Couldn't load articles
+                </h3>
+
+                <p class="mt-2 max-w-md text-sm text-(--color-dark)/70">
+                    Something went wrong while fetching our articles.
+                    Please check your internet connection and try again.
+                </p>
+
+                <button type="button" (click)="retryPosts()"
+                    class="mt-5 inline-flex cursor-pointer items-center justify-center gap-2 rounded-full bg-(--color-primary) px-5 py-2.5 text-sm font-medium text-white transition-opacity hover:opacity-90 focus:outline-none focus-visible:ring-2 focus-visible:ring-(--color-primary) focus-visible:ring-offset-2">
+
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M20 7v5h-5" />
+                        <path d="M4 17v-5h5" />
+                        <path d="M5.6 9a7 7 0 0 1 11.6-2L20 12" />
+                        <path d="M18.4 15a7 7 0 0 1-11.6 2L4 12" />
+                    </svg>
+
+                    Try Again
+                </button>
+            </div>
+            }
+
+
+            @else if (filteredPosts().length > 0) {
+            <ul class="grid grid-cols-1 items-stretch gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
+
+                @for (post of filteredPosts(); track post.sys.id) {
+                <li class="flex">
+                    <article
+                        class="group relative flex w-full flex-col overflow-hidden rounded-3xl border border-black/10 bg-white transition-all duration-300 ease-out hover:border-(--color-primary) hover:shadow-md motion-reduce:transition-none">
+
+                        <div class="relative h-48 overflow-hidden bg-(--color-primary)/10 sm:h-52">
+
+                            @if (getImageUrl(post.fields.featuredImage); as imageUrl) {
+                            <img [src]="imageUrl" [alt]="getImageTitle(post.fields.featuredImage) || post.fields.title"
+                                width="640" height="400" loading="lazy"
+                                class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105 motion-reduce:transition-none" />
+                            } @else {
+                            <div aria-hidden="true"
+                                class="absolute inset-0 bg-[radial-gradient(circle_at_1px_1px,rgba(0,0,0,0.1)_1px,transparent_0)] bg-size-[20px_20px]">
+                            </div>
+
+                            <div aria-hidden="true"
+                                class="absolute -right-12 -top-12 h-40 w-40 rounded-full bg-(--color-primary)/20 blur-3xl">
+                            </div>
+
+                            <div class="absolute inset-0 flex items-center justify-center text-(--color-primary)">
+                                <svg class="h-10 w-10" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                                    aria-hidden="true">
+                                    <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z" />
+                                    <path d="M14 3v6h6" />
+                                    <path d="M8 13h8M8 17h5" />
+                                </svg>
+                            </div>
+                            }
+                        </div>
+
+                        <div class="flex flex-1 flex-col gap-3 p-5 sm:p-6">
+
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+
+                                @if (getCategoryName(post.fields.category); as category) {
+                                <span
+                                    class="w-fit rounded-full bg-(--color-primary)/10 px-4 py-1.5 text-xs font-medium uppercase text-(--color-primary)">
+                                    {{ category }}
+                                </span>
+                                }
+
+                                @if (post.fields.publishedDate) {
+                                <span class="text-xs text-(--color-dark)/50">
+                                    {{ post.fields.publishedDate | date:'MMM d, y' }}
+                                    · {{ getReadTime(post.fields.content) }} min
+                                </span>
+                                }
+                            </div>
+
+                            <h3 class="text-lg font-semibold leading-snug sm:text-xl">
+                                <a [routerLink]="['/blog', post.fields.slug]"
+                                    class="transition-colors after:absolute after:inset-0 group-hover:text-(--color-primary) focus:outline-none focus-visible:text-(--color-primary)">
+                                    {{ post.fields.title }}
+                                </a>
+                            </h3>
+
+                            @if (post.fields.excerpt) {
+                            <p class="text-sm leading-relaxed text-(--color-dark)/70">
+                                {{ post.fields.excerpt }}
+                            </p>
+                            }
+                        </div>
+                    </article>
+                </li>
+                }
+            </ul>
+            }
+
+
+            @else if (blogPosts().length === 0 && !searchTerm()) {
+            <div
+                class="flex flex-col items-center justify-center rounded-xl border border-black/10 bg-black/2 px-5 py-16 text-center">
+
+                <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-full bg-(--color-primary)/10">
+                    <svg class="h-7 w-7 text-(--color-primary)" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 7v14" />
+                        <path
+                            d="M3 18V5a1 1 0 0 1 1-1h4a4 4 0 0 1 4 4 4 4 0 0 1 4-4h4a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-4a4 4 0 0 0-4 2 4 4 0 0 0-4-2H4a1 1 0 0 1-1-1Z" />
+                    </svg>
+                </div>
+
+                <h3 class="text-xl font-semibold">
+                    No articles published yet
+                </h3>
+
+                <p class="mt-2 max-w-md text-sm text-(--color-dark)/70">
+                    We're working on bringing you insightful articles and updates.
+                    Please check back soon for something new.
+                </p>
+            </div>
+            }
+
+
+            @else {
+            <div
+                class="flex flex-col items-center justify-center rounded-xl border border-black/10 bg-black/2 px-5 py-16 text-center">
+
+                <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-full bg-(--color-primary)/10">
+                    <svg class="h-7 w-7 text-(--color-primary)" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+                </div>
+
+                <h3 class="text-xl font-semibold">
+                    No articles found
+                </h3>
+
+                <p class="mt-2 max-w-md text-sm text-(--color-dark)/70">
+                    We couldn't find any articles matching your search or category.
+                    Try another keyword or clear your filters.
+                </p>
+
+                <button type="button" (click)="clearFilters()"
+                    class="mt-5 cursor-pointer rounded-full bg-(--color-primary) px-5 py-2.5 text-sm font-medium text-white transition-opacity hover:opacity-90 focus:outline-none focus-visible:ring-2 focus-visible:ring-(--color-primary) focus-visible:ring-offset-2">
+                    Clear filters
+                </button>
+            </div>
+            }
+
+        </div>
+    </section>
+
+</main>
